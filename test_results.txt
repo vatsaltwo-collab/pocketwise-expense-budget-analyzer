@@ -1,0 +1,11 @@
+test_amount_must_be_positive (test_project.PocketWiseTests.test_amount_must_be_positive) ... ok
+test_csv_round_trip (test_project.PocketWiseTests.test_csv_round_trip) ... ok
+test_date_format_and_real_date (test_project.PocketWiseTests.test_date_format_and_real_date) ... ok
+test_exactly_eighty_percent_is_near_limit (test_project.PocketWiseTests.test_exactly_eighty_percent_is_near_limit) ... ok
+test_month_summary_totals (test_project.PocketWiseTests.test_month_summary_totals) ... ok
+test_over_budget_and_rank_order (test_project.PocketWiseTests.test_over_budget_and_rank_order) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK

@@ -1,0 +1,11 @@
+date,type,category,description,amount
+2026-11-01,Income,Allowance,Monthly allowance,15000
+2026-11-05,Income,Part-time,Tutoring income,4000
+2026-11-02,Expense,Food,Groceries,1200
+2026-11-08,Expense,Food,Meals on campus,900
+2026-11-20,Expense,Food,Weekend meals,600
+2026-11-03,Expense,Transport,Metro and bus,500
+2026-11-15,Expense,Transport,Auto fares,350
+2026-11-04,Expense,Education,Textbooks and notes,2400
+2026-11-11,Expense,Entertainment,Movie and outing,800
+2026-11-18,Expense,Shopping,Clothes and supplies,1300
